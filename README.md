@@ -58,4 +58,8 @@ To compile and run this project from the source code, you need:
 5. **Match Velocity:** Do not fly straight into the station! Ensure your **Rel.Vel** (Relative Velocity) is below `100.0 m/s` (turns green) before entering the station's docking radius.
 
 
+## License
+
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
+*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
 
