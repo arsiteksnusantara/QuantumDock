@@ -1,12 +1,13 @@
 # QuantumDock
 
-> **QUANTUM-DOCK: DeepSpace OS** is a tactical space navigation and orbital mechanics simulator developed natively in Lazarus/Free Pascal. 
+![Lazarus Supported](https://img.shields.io/badge/Lazarus-Supported-blue.svg)
+![FPC Supported](https://img.shields.io/badge/FPC-Supported-yellow.svg)
+![BGRABitmap](https://img.shields.io/badge/Dependency-BGRABitmap-brightgreen.svg)
 
-Players must navigate a fragile cargo module to a moving space station using realistic Keplerian physics. Manage thrust, fuel, avionics battery, and hull integrity through a custom-rendered, retro-industrial tactical terminal interface. 
+**QUANTUM-DOCK: DeepSpace OS** is a tactical space navigation and orbital mechanics simulator developed natively in Lazarus/Free Pascal. Players must navigate a fragile cargo module to a moving space station using realistic Keplerian physics. Manage thrust, fuel, avionics battery, and hull integrity through a custom-rendered, retro-industrial tactical terminal interface. 
 
 This is not a casual arcade game; it's a hardcore survival simulation where every orbital burn counts.
 
----
 
 ## ✨ Key Features
 
@@ -20,7 +21,6 @@ This is not a casual arcade game; it's a hardcore survival simulation where ever
 * **Custom UI & Rendering:** Built entirely using `BGRABitmap` for off-screen buffered rendering, featuring CRT scanlines, glitch effects, and tactical geometries.
 * **SQLite Telemetry Logging:** Background queue-based SQLite integration that logs your mission parameters, maneuver commands, and success/failure rates into `telemetry.db`.
 
----
 
 ## 📸 Screenshots
 
@@ -45,7 +45,7 @@ To compile and run this project from the source code, you need:
 2. Open `QuantumDock.lpi` in Lazarus.
 3. Hit `F9` to Compile and Run.
 
----
+
 
 ## 🕹️ How to Play
 
@@ -55,5 +55,5 @@ To compile and run this project from the source code, you need:
 4. **Intercept Fuel:** If a blue diamond (Fuel Capsule) appears, adjust your orbit to intercept it before your fuel runs out.
 5. **Match Velocity:** Do not fly straight into the station! Ensure your **Rel.Vel** (Relative Velocity) is below `100.0 m/s` (turns green) before entering the station's docking radius.
 
----
+
 
