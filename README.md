@@ -8,6 +8,11 @@
 
 This is not a casual arcade game; it's a hardcore survival simulation where every orbital burn counts.
 
+## 📸 Screenshots
+
+<img width="950" height="500" alt="Success" src="https://github.com/user-attachments/assets/a2b57a56-63c4-4f4b-95bf-dd61b9a4348c" />
+
+---
 
 ## ✨ Key Features
 
@@ -22,9 +27,6 @@ This is not a casual arcade game; it's a hardcore survival simulation where ever
 * **SQLite Telemetry Logging:** Background queue-based SQLite integration that logs your mission parameters, maneuver commands, and success/failure rates into `telemetry.db`.
 
 
-## 📸 Screenshots
-
-<img width="950" height="500" alt="Success" src="https://github.com/user-attachments/assets/a2b57a56-63c4-4f4b-95bf-dd61b9a4348c" />
 
 ---
 
